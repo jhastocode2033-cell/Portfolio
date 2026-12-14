@@ -32,12 +32,12 @@ const PROJECTS: { title: string; description: string; tech: string[]; repo?: str
     live: 'https://aduwomotors-liard.vercel.app/',
   },
   {
-    title: 'Food Recipe Website',
+    title: 'Agency AI ',
     description:
-      'A recipe website interface designed around clear content presentation, intuitive navigation, and a polished user experience.',
-    tech: ['React', 'TypeScript', 'Tailwind CSS'],
-    repo: 'https://github.com/jhastocode2033-cell/Food_Recipe',
-    live: 'https://food-recipe-henna-eta.vercel.app/',
+      'A test website interface designed around clear content presentation, intuitive navigation, and a polished user experience. Also a form was test using web3 forms',
+    tech: ['React', 'JavaScript', 'Tailwind CSS'],
+    repo: 'https://github.com/jhastocode2033-cell/Agency-AI',
+    live: 'https://agencyai-kappa.vercel.app/',
   },
 ]
 
